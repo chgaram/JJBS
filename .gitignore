@@ -1,0 +1,22 @@
+# Python byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build artifacts & compiled binaries (distributed via GitHub Releases)
+build/
+dist/
+Wizet.exe
+Wizet_설치패키지/
+Wizet_설치패키지.zip
+
+# Logs & local runtime data
+*.log
+.env
+.venv/
+venv/
+*.pfx
+*.key
+
+# Nested unused git subfolder
+시간외관리/
